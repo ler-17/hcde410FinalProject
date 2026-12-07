@@ -34,6 +34,16 @@ Validation/Manual Check I hand-labeled about 100 randomly sampled matches per ca
 
 Macro-Composition analysis I joined each line in the Poetry Corpus to its Gutenberg, Dammit metadata by Gutenberg ID, then reported the share of lines by author birth/death era and language tag, along with metadata coverage. This shows which macro-periods the corpus emphasizes, and the coverage check shows how far the findings generalize.
 
+**Limitations**
+Whose data, values, or perspectives does your project leave out?
+
+Since my project does not work with real langauge models trained on the dataset, but makes inferences about what biases *would* be inherited by language models, I cannot incorporate the experiences of real creative computational poets or creative computational poetry readers.
+
+What does that mean for what your findings can and can't say?
+
+My project cannot make any claims about how the linguistic bias present in a creative computational language model would affect the experience of creating poetry nor the quality of the created poetry since I don't draw on the perspectives of poets or readers. I can't claim that presence or lack of linguistic diverstiy would lead to 'better' or 'worse' creative computational poetry, but simply describe what kind of linguistic bias might be present in creative computational language models. 
+
+
 [1] Creative Data Generation: A Review Focusing on Text and Poetry (https://arxiv.org/html/2305.08493)
 
 [2] Mixed Messages: The Limits of Automated Social Media Content Analysis (https://cdt.org/wp-content/uploads/2017/12/Mixed-Messages-Paper.pdf)
