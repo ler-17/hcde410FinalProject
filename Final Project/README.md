@@ -87,9 +87,9 @@ File list:
 
 - **Gutenberg Poetry Corpus:** Allison Parrish. https://github.com/aparrish/gutenberg-poetry-corpus
 - **Gutenberg, Dammit:** Allison Parrish. https://github.com/aparrish/gutenberg-dammit/
-- The underlying texts come from Project Gutenberg. [State each repository's license as written in its README. The underlying texts being US public domain does not automatically determine the terms of the compiled datasets.]
+- The underlying texts come from Project Gutenberg. Both datasets are free to use, share, and adapt. The Poetry Corpus is licensed under the MIT license and the Gutenberg, Dammit dataset uses the creative commmons license (https://creativecommons.org/licenses/by-sa/4.0/).
 - **Code and written materials** in this repository are released under the MIT License (see `LICENSE`).
-- Some marker words came from Lahti, D. (2018), "Talk Like a Highlander – 1000 Archaic and Scottish Words from the Works of Sir Walter Scott," Great Lit (CUNY Commons). [Add the source for each marker in the marker table.]
+- Marker words came Wiktionary (https://www.wiktionary.org)
 
 ## Limitations
 - Only spelling and word choice were measured, not grammar, phonology, or context.
@@ -104,12 +104,4 @@ File list:
 
 ## Ethical considerations
 
-The project uses open historical text and no human subjects. "Non-standard" is used as a descriptive term, not a judgment of correctness. Matches for African American and other marginalized varieties are treated as representations of speech by authors of unknown background, not transcriptions, and are limited to documented literary respellings. Potentially offensive or stereotyped dialect material is quoted as little as possible.
-
-## References
-
-[1] https://posts.decontextualize.com/language-models-poetry/
-[2] https://cdt.org/insights/mixed-messages-the-limits-of-automated-social-media-content-analysis/
-[3] https://aclanthology.org/2024.emnlp-main.750/
-[4] Jacobs, A.M. [add full citation]
-[5] Messner and Lippincott [add full citation]
+The project uses open historical text and no human subjects. "Non-standard" is used as a descriptive term, not a judgment of correctness. Matches for African American and other marginalized varieties are treated as representations of speech by authors of unknown background, not transcriptions, and are limited to documented literary respellings. Potentially offensive or stereotyped dialect material is not quoted.
